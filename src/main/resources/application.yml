@@ -1,0 +1,17 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: resource-server
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          # This must be your auth-server issuer
+          issuer-uri: http://localhost:9000
+
+logging:
+  level:
+    org.springframework.security: DEBUG
